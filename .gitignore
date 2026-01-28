@@ -1,0 +1,15 @@
+node_modules/
+.conda/
+dataset/
+training/
+thesis_outputs/
+dist/
+build/
+out/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+*.log
+
