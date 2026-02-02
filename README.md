@@ -43,13 +43,13 @@ AI-Powered-Pneumonia-Detection-WebApp/
 ├── backend/
 │   ├── models/
 │   │   └── xray_model.h5
-│   ├── app.py (or main.py)
+│   ├── app.py
 │   ├── requirements.txt
 │   └── utils/
-├── src/ (if frontend framework is used)
-├── public/ (if applicable)
-├── index.html (if applicable)
-├── package.json (if applicable)
+├── src/
+├── public/
+├── index.html 
+├── package.json
 └── README.md
 ```
 
@@ -68,7 +68,7 @@ cd AI-Powered-Pneumonia-Detection-WebApp
 
 ## Backend Setup (Python)
 
-### 2. Create Virtual Environment (Recommended)
+### 2. Create Virtual Environment 
 
 ```bash
 python -m venv venv
