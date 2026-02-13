@@ -146,5 +146,5 @@ The model used in this project is a deep learning CNN model trained to classify 
 
 ## Author
 
-Mandeep Kumar
+Name:- Mandeep Kumar
 GitHub: [https://github.com/mandeep6207](https://github.com/mandeep6207)
