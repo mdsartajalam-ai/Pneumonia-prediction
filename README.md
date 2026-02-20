@@ -1,5 +1,5 @@
 
-# AI-Powered Deep Learning Pneumonia Detection and Analyzer WebApp
+# AI-Powered Deep Learning Pneumonia Detection and Analysis WebApp
 
 AI-Powered Pneumonia Detection WebApp is a web-based application that detects pneumonia from Chest X-ray images using a trained deep learning model. The system provides a simple interface for uploading X-ray images and returns prediction results through a backend inference API.
 
