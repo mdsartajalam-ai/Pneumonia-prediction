@@ -3,10 +3,12 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
-  "scripts": {
-    "build": "vite build",
-    "dev": "vite"
-  },
+"scripts": {
+  "build": "vite build",
+  "dev": "vite",
+  "backend": "cd backend && venv\\Scripts\\python app.py",
+  "start-all": "concurrently \"npm run dev\" \"npm run backend\""
+},
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
@@ -70,6 +72,7 @@
     "@types/react": "^19.2.8",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "4.7.0",
+    "concurrently": "^9.2.1",
     "tailwindcss": "4.1.12",
     "vite": "6.3.5"
   },
